@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T09:41:04.470453Z",
+  "updated_at": "2026-12-23T09:20:59.046362Z",
   "counts": {
     "domain.txt": 9073,
-    "ip.txt": 6506,
+    "ip.txt": 6520,
     "lulu_blocklist.txt": 57,
     "url.txt": 10
   }
